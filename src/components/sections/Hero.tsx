@@ -6,33 +6,29 @@ import { profile } from "@/data/profile";
 
 /** Section index for the page's table of contents. */
 const navItems = [
-  { href: "#skills", index: "01", label: "Skills" },
-  { href: "#experience", index: "02", label: "Experience" },
-  { href: "#certifications", index: "03", label: "Certifications" },
-  { href: "#work", index: "04", label: "Selected Work" },
-  { href: "#contact", index: "05", label: "Contact" },
+{ href: "#skills", index: "01", label: "Skills" },
+{ href: "#experience", index: "02", label: "Experience" },
+{ href: "#certifications", index: "03", label: "Certifications" },
+{ href: "#work", index: "04", label: "Selected Work" },
+{ href: "#contact", index: "05", label: "Contact" },
 ];
 
 /**
- * Hero — name, availability, bio, and a ruled table of contents that hands
- * the visitor straight to the sections that prove capability.
- */
+* Hero — name, availability, bio, and a ruled table of contents that hands
+* the visitor straight to the sections that prove capability.
+*/
 export function Hero() {
-  return (
-    <section id="top" className="border-b border-line">
-      <Container className="pb-16 pt-14 sm:pb-24 sm:pt-20">
-        <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-8">
-            <h1
-              id="hero-name"
-              className="hero-name text-[clamp(2.5rem,6.5vw,4.75rem)] font-extrabold leading-[0.95] tracking-tightest text-accent"
-            >
-              {profile.name}
-            </h1>
+return (
+<section id="top" className="border-b border-line">
+  <Container className="pb-16 pt-14 sm:pb-24 sm:pt-20">
+    <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
+      <div className="lg:col-span-8">
+        <h1 id="hero-name"
+          className="hero-name text-[clamp(2.5rem,6.5vw,4.75rem)] font-extrabold leading-[0.95] tracking-tightest text-accent">
+          {profile.name}
+        </h1>
 
-            <p
-              className="hero-in mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-fg"
-              style={{ "--d": "0.08s" } as CSSProperties}
+        <p className="hero-in mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-fg" style={{ "--d": "0.08s" } as CSSProperties}
             >
               {profile.role}
             </p>
@@ -54,18 +50,18 @@ export function Hero() {
           </div>
 
           <figure
-            className="hero-in relative mx-auto aspect-[4/5] w-32 shrink-0 self-center overflow-hidden rounded-md border border-line sm:w-36 lg:col-span-4 lg:w-48"
-            style={{ "--d": "0.22s" } as CSSProperties}
-          >
-            <Image
-              src="/profile/profile.webp"
-              alt={profile.name}
-              fill
-              sizes="(max-width: 1024px) 288px, 384px"
-              priority
-              className="object-cover"
-            />
-          </figure>
+  className="hero-in relative mx-auto aspect-square w-44 shrink-0 self-center overflow-hidden rounded-full border border-line sm:w-52 lg:col-span-4 lg:w-64"
+  style={{ "--d": "0.22s" } as CSSProperties}
+>
+  <Image
+    src="/profile/profile.webp"
+    alt={profile.name}
+    fill
+    sizes="(max-width: 640px) 176px, (max-width: 1024px) 208px, 256px"
+    priority
+    className="object-cover"
+  />
+</figure>
         </div>
 
         <nav
